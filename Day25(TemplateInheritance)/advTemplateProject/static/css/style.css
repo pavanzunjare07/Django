@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    
+}
+header{
+    width: 100vw;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: top right bottom left */
+    padding: 0 40px 0 40px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+a{
+    text-decoration: none;
+    font-size: 25px;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+#heading1{
+    width: 100vw;
+    height: 50vh;
+    font-size: 60px;
+    font-family: algerian;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+#baseh1{
+    width: 100vw;
+    height: 50vh;
+    font-size: 60px;
+    font-family: algerian;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+

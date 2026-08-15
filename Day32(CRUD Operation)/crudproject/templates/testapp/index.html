@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+{% extends "testapp/base.html" %}
+
+{% block body_block %}
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f8;
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin: 30px 0 20px;
+    }
+
+    hr {
+        border: 0;
+        height: 2px;
+        background-color: #ddd;
+        margin-bottom: 25px;
+    }
+
+    table {
+        width: 90%;
+        margin: auto;
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    th {
+        background-color: #343a40;
+        color: white;
+        padding: 12px;
+        text-align: center;
+    }
+
+    td {
+        padding: 10px;
+        text-align: center;
+        border: 1px solid #ddd;
+    }
+
+    tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 8px 14px;
+        text-decoration: none;
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+    }
+
+    .btn-primary:hover {
+        background-color: #0056b3;
+    }
+
+    .btn-danger {
+        background-color: #dc3545;
+    }
+
+    .btn-danger:hover {
+        background-color: #a71d2a;
+    }
+
+    .btn-success {
+        background-color: #28a745;
+    }
+
+    .btn-success:hover {
+        background-color: #1e7e34;
+    }
+
+    .insert-btn {
+        text-align: center;
+        margin-top: 25px;
+    }
+</style>
+
+<h1>Welcome to Employee Page.</h1>
+<hr>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Employee ID</th>
+            <th>Employee Name</th>
+            <th>Employee Salary</th>
+            <th>Employee Address</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for emp in emp_list %}
+        <tr>
+            <td>{{emp.id}}</td>
+            <td>{{emp.eno}}</td>
+            <td>{{emp.ename}}</td>
+            <td>{{emp.esal}}</td>
+            <td>{{emp.eaddr}}</td>
+            <td>
+                <a href="/update/{{emp.id}}" class="btn btn-primary">Update</a>
+                <a href="/delete/{{emp.id}}" class="btn btn-danger">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div class="insert-btn">
+    <a class="btn btn-success" href="insert/">Insert New Employee</a>
+</div>
+
+{% endblock %}
+

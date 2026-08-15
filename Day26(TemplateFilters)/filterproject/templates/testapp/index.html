@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+{%load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% for record in records %}
+    <h1>{{record.name | upper}} Details</h1>
+    <hr size="3">
+    <ul>
+        <li>Name: {{record.name | title}}</li>
+        <li>Subject: {{record.subject | lower}}</li>
+        <li>Department: {{record.dept | title}}</li>
+        <li>Date: {{record.date |date:'d-b-y'}}</li>
+    </ul>
+
+
+    {% endfor %}
+</body>
+</html>

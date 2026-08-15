@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: cyan;
+            text-align: center;
+        }
+        header{
+            width: 100vw;
+            height: 15vh;
+            background-color: darkblue;
+            color: white;
+            padding: 30px;
+        }
+        form{
+            border: 2px solid black;
+            padding: 30px;
+            margin: 40px;
+        }
+        #btn{
+            margin-top: 10px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <header><h1>Student Form</h1></header>
+    <!-- inserting form object into template -->
+     <form method="POST">
+        {% csrf_token %}
+        {{form.as_p}}
+        <input id="btn" type="submit" value="register">
+     </form>
+
+</body>
+</html>

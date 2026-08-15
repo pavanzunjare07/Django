@@ -1,0 +1,87 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Heading */
+h1{
+    color: #0d47a1;
+    margin-bottom: 25px;
+    font-size: 40px;
+}
+
+/* Image */
+img{
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 0 auto 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Make the ULs appear in 3 columns */
+ul{
+    display: inline-block;
+    width: 30%;
+    margin: 10px;
+    padding: 0;
+    list-style: none;
+    vertical-align: top;
+}
+
+/* List item */
+li{
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+li:hover{
+    transform: translateY(-5px);
+    background: #1976d2;
+}
+
+/* Link */
+li a{
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+}
+
+li:hover a{
+    color: white;
+}
+
+/* Tablet */
+@media (max-width: 768px){
+    ul{
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+    ul{
+        width: 100%;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+}

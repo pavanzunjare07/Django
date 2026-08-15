@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Website</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>News Portal</h1>
+        <nav>
+            <a href="{% url 'movie' %}">Movies</a>
+            <a href="{% url 'sports' %}">Sports</a>
+            <a href="{% url 'politics' %}">Politics</a>
+            <a href="{% url 'tech' %}">Tech</a>
+            <a href="/">Home</a>
+        </nav>
+    </header>
+    {% block body %}
+        <h1 id="baseh1">This is Home Page</h1>
+    {% endblock %}
+</body>
+</html>

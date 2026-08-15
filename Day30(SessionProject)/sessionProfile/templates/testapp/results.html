@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+        }
+
+        .container {
+            width: 550px;
+            margin: 80px auto;
+            padding: 35px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+
+        li {
+            padding: 14px;
+            margin-bottom: 10px;
+            background-color: #f1f3f5;
+            border-left: 5px solid #007bff;
+            border-radius: 5px;
+            font-size: 17px;
+        }
+
+        .home-button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .home-button:hover {
+            background-color: #0056b3;
+        }
+
+        .no-data {
+            text-align: center;
+            color: #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        {% if request.session %}
+
+            <h1>Thank You {{name}} ! For Providing your information.</h1>
+            <ul>
+                {% for key, value in request.session.items %}
+                    <li>{{ key|upper }} : {{ value}}</li>
+                {% endfor %}
+            </ul>
+
+        {% else %}
+
+            <h1 class="no-data">No Information Available</h1>
+
+        {% endif %}
+
+        <a href="/" class="home-button">Home</a>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+{% extends "testapp/base.html" %}
+
+{% block body_block %}
+
+<style>
+    .exam-container {
+        max-width: 850px;
+        margin: 50px auto;
+        padding: 40px;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .exam-container h1 {
+        text-align: center;
+        color: #2c3e50;
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .heading-1 {
+        color: #007bff;
+        font-size: 28px;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #007bff;
+        padding-bottom: 10px;
+    }
+
+    .exam-container ul {
+        padding-left: 25px;
+    }
+
+    .exam-container li {
+        list-style-type: none;
+        background: #f4f8ff;
+        margin: 12px 0;
+        padding: 15px 20px;
+        border-left: 5px solid #007bff;
+        border-radius: 8px;
+        color: #34495e;
+        font-size: 17px;
+        transition: 0.3s;
+    }
+
+    .exam-container li:hover {
+        background: #e8f1ff;
+        transform: translateX(5px);
+    }
+
+    .jumbotron {
+        background: #f8f9fa;
+        min-height: 80vh;
+        padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+        .exam-container {
+            margin: 20px 10px;
+            padding: 25px 20px;
+        }
+
+        .exam-container h1 {
+            font-size: 28px;
+        }
+
+        .heading-1 {
+            font-size: 23px;
+        }
+
+        .exam-container li {
+            font-size: 15px;
+        }
+    }
+</style>
+
+<div class="jumbotron">
+    <div class="exam-container">
+
+        <h1>Welcome to PavanExams</h1>
+
+        <h2 class="heading-1">Instructions</h2>
+
+        <ul>
+            <li>Rule-1: Read all questions carefully.</li>
+            <li>Rule-2: Manage your time properly.</li>
+            <li>Rule-3: Do not use unfair means.</li>
+            <li>Rule-4: Submit the exam before the time ends.</li>
+        </ul>
+
+    </div>
+</div>
+
+{% endblock %}

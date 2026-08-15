@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+{% extends "testapp/base.html" %}
+
+{% block body_block %}
+
+<style>
+    .signup-page {
+        min-height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 15px;
+        background: #f4f7fb;
+    }
+
+    .signup-card {
+        width: 100%;
+        max-width: 500px;
+        background: white;
+        padding: 35px 40px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .signup-card h1 {
+        text-align: center;
+        color:rgb(60, 113, 148);
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .signup-card p {
+        margin-bottom: 18px;
+    }
+
+    .signup-card input {
+        width: 100%;
+        padding: 11px 12px;
+        border: 1px solid #ced4da;
+        border-radius: 7px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+
+    .signup-card input:focus {
+        border-color: #007bff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(207, 73, 6, 0.25);
+    }
+
+    .signup-btn {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 7px;
+        background: #007bff;
+        color: white;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .signup-btn:hover {
+        background: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+        .signup-card {
+            padding: 25px 20px;
+        }
+
+        .signup-card h1 {
+            font-size: 24px;
+        }
+    }
+</style>
+
+<div class="signup-page">
+    <div class="signup-card">
+
+        <h1>Please Signup To Write Exams</h1>
+
+        <form method="post">
+            {% csrf_token %}
+
+            {{ form.as_p }}
+
+            <input type="submit" value="Signup" class="signup-btn">
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}

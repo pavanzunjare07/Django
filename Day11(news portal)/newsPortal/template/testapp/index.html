@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+{%load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Portal</title>
+    <link rel="stylesheet" href="{%static 'css/style.css'%}">
+    <style>
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #dbeafe);
+    text-align: center;
+    padding: 40px;
+}
+
+/* Image Styling */
+img {
+    width: 80%;
+    max-width: 500px;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 40px;
+}
+
+/* Remove Default List Style */
+ul {
+    list-style: none;
+}
+
+/* Space Between Items */
+li {
+    margin: 20px 0;
+}
+
+/* Link Styling */
+li a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    background-color: #2563eb;
+    padding: 15px 40px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Hover Effect */
+li a:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+    </style>
+</head>
+<body>
+    <h1 style="color: black;">Welcome to the News Portal</h1>
+
+    <img src="{% static 'images/newsWeb.jpeg' %}" alt="Welcome Image">
+
+    <ul>
+        <li><a href="movies/">Movies Information</a></li>
+        <li><a href="sports/">Sports Information</a></li>
+        <li><a href="politics/">Politics Information</a></li>
+    </ul>
+</body>
+</html>

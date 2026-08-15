@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+</head>
+<body>
+    <h1>Student form</h1>
+    <form method="POST">
+        <!-- following token is used to target the internal url not show any error-->
+        {% csrf_token %}  
+        {{obj}}
+        <input type="Submit">
+    </form>
+</body>
+</html>
